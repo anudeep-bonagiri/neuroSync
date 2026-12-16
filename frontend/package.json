@@ -14,7 +14,7 @@
     "@types/three": "^0.182.0",
     "clsx": "^2.1.1",
     "framer-motion": "^12.34.0",
-    "next": "16.1.6",
+    "next": "^16.5.2",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "react-icons": "^5.5.0",
@@ -27,8 +27,13 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.1.6",
+    "eslint-config-next": "^16.5.2",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "overrides": {
+    "three-stdlib": {
+      "fflate": "^0.8.4"
+    }
   }
 }
